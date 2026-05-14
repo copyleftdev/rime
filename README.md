@@ -2,8 +2,8 @@
 
 Lock-free delta-xDS control plane for Envoy, written in Rust.
 
-[![crates.io](https://img.shields.io/crates/v/rime.svg)](https://crates.io/crates/rime)
-[![docs.rs](https://img.shields.io/docsrs/rime)](https://docs.rs/rime)
+[![crates.io](https://img.shields.io/crates/v/rime-xds.svg)](https://crates.io/crates/rime-xds)
+[![docs.rs](https://img.shields.io/docsrs/rime-xds)](https://docs.rs/rime-xds)
 [![license](https://img.shields.io/crates/l/rime)](LICENSE-MIT)
 
 `rime` is a transport-agnostic xDS management server kernel. It tracks Envoy resources
@@ -97,9 +97,9 @@ any other.
 
 ```toml
 [dependencies]
-rime  = "0.1"
-tokio = { version = "1", features = ["sync"] }
-bytes = "1"
+rime-xds = "0.1"
+tokio    = { version = "1", features = ["sync"] }
+bytes    = "1"
 ```
 
 ```rust
