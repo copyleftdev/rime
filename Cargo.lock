@@ -48,7 +48,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rime"
+name = "rime-xds"
 version = "0.1.0"
 dependencies = [
  "arc-swap",
