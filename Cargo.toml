@@ -1,0 +1,21 @@
+[package]
+name        = "rime"
+version     = "0.1.0"
+edition     = "2021"
+description = "Lock-free delta-xDS control plane for Envoy. Incremental updates, zero-copy fan-out, and content-addressed versioning — the performant Rust alternative to go-control-plane."
+keywords    = ["xds", "envoy", "control-plane", "service-mesh", "delta-xds"]
+categories  = ["network-programming", "asynchronous", "concurrency"]
+license     = "MIT OR Apache-2.0"
+repository  = "https://github.com/copyleftdev/rime"
+documentation = "https://docs.rs/rime"
+readme      = "README.md"
+
+[dependencies]
+arc-swap    = "1.7"
+bytes       = "1.9"
+mutants     = "0.0.3"
+tokio       = { version = "1", features = ["sync"] }
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros", "time"] }
