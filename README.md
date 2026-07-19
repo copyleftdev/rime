@@ -1,5 +1,7 @@
 # rime
 
+[![Tip my tokens](https://tokentip.to/badge/copyleftdev.svg?logo=1)](https://tokentip.to/@copyleftdev)
+
 Lock-free delta-xDS control plane for Envoy, written in Rust.
 
 [![crates.io](https://img.shields.io/crates/v/rime-xds.svg)](https://crates.io/crates/rime-xds)
